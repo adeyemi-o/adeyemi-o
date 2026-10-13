@@ -10,7 +10,7 @@
 
 **Business Technology Analysis • Software Engineering • Applied AI • Healthcare Technology • Automation**
 
-[![Lead — Gridhouse Digital](https://img.shields.io/badge/Founder-Gridhouse_Digital-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gridhouse-digital)
+[![Lead — Gridhouse Digital](https://img.shields.io/badge/Lead-Gridhouse_Digital-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gridhouse-digital)
 [![GitHub followers](https://img.shields.io/github/followers/adeyemi-o?style=for-the-badge&logo=github&label=Follow)](https://github.com/adeyemi-o?tab=followers)
 ![Profile views](https://komarev.com/ghpvc/?username=adeyemi-o&style=for-the-badge&color=FF4500&label=PROFILE+VIEWS)
 
