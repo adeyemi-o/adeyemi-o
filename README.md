@@ -77,7 +77,6 @@ AI-supported guidance for African students pursuing international education, bui
 | **HOMS** | Healthcare hiring, onboarding, training, and compliance operations | [View](https://github.com/gridhouse-digital/Healthcare-Operations-Management-System) |
 | **Admin Compliance Dashboard** | Org-wide compliance reporting and staff oversight for WordPress + LearnDash | [View](https://github.com/gridhouse-digital/Gridhouse-admin-compliance-dashboard-plugin) |
 | **Employee Compliance Dashboard** | Each employee's training status, deadlines, and required actions | [View](https://github.com/gridhouse-digital/Gridhouse-employee-compliance-dashboard-plugin) |
-| **Agency Agents** | Reusable AI-agent roles and operating patterns for digital teams | [View](https://github.com/gridhouse-digital/agency-agents) |
 | **Akada Prototype** | RAG-powered education and student guidance | [View](https://github.com/gridhouse-digital/Akada-Prototype) |
 | **Gridhouse Digital Website** | Gridhouse's AI-first web experience | [View](https://github.com/gridhouse-digital/gridhouse-websitev2) |
 
