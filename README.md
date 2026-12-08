@@ -20,7 +20,7 @@
 
 ## About
 
-I'm **Adeyemi Oyinlola**, a **Tech Lead focused on AI systems**, based in Toronto, Canada.
+I'm **Adeyemi Oyinlola**, a **Tech Lead focused on AI-native applications**, based in Toronto, Canada.
 
 I lead technology delivery at **[Gridhouse Digital](https://github.com/gridhouse-digital)**, an AI-first product and engineering studio. My job is to take a messy operational problem, design the architecture, set the guardrails, and coordinate the people and agents who build it — from first workshop to production.
 
